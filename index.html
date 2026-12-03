@@ -13,6 +13,10 @@
 <meta property="og:title" content="Песок, гравий и вывоз мусора в Барановичах — ИП Зданович">
 <meta property="og:description" content="Самосвал до 3 тонн, кузов 6 м³, разгрузка на три стороны. Грузчики в составе. Барановичи и район, без выходных.">
 <meta property="og:url" content="https://99sitefast-ai.github.io/zdanovich-gruzoperevozki-baranovichi/">
+<meta property="og:image" content="https://99sitefast-ai.github.io/zdanovich-gruzoperevozki-baranovichi/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
@@ -168,6 +172,7 @@ a.row{text-decoration:none}
 .tip__list li.on b{color:#D08A5C}
 .tip__stage{position:relative;height:min(64vh,540px);border:1px solid rgba(241,236,227,.16)}
 .tip__stage canvas{display:block;width:100%;height:100%}
+.tip__stage.is-static .tip__hint{display:none}
 .tip__hint{position:absolute;left:14px;bottom:12px;font-family:"Oswald",sans-serif;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,236,227,.45)}
 
 /* ---------- steps ---------- */
@@ -335,17 +340,22 @@ a.row{text-decoration:none}
         </div>
         <div class="stage" id="stageHero" aria-hidden="true">
           <canvas id="cvHero"></canvas>
-          <svg class="stage__fallback" id="fbHero" viewBox="0 0 400 240" role="img" aria-label="Самосвал с кузовом 6 кубометров и разгрузкой на три стороны" hidden>
-            <rect x="0" y="0" width="400" height="240" fill="none"/>
-            <path d="M40 176h320" stroke="#15171A" stroke-opacity=".18" stroke-width="1"/>
-            <path d="M64 176v-56h150l34-30h64v86" fill="none" stroke="#15171A" stroke-opacity=".55" stroke-width="1.6"/>
-            <path d="M214 90l30 30H214z" fill="#15171A" fill-opacity=".1" stroke="#15171A" stroke-opacity=".5" stroke-width="1.4"/>
-            <rect x="86" y="132" width="118" height="44" fill="#9C4A22" fill-opacity=".14" stroke="#9C4A22" stroke-opacity=".5" stroke-width="1.2"/>
-            <circle cx="108" cy="182" r="14" fill="none" stroke="#15171A" stroke-opacity=".6" stroke-width="1.6"/>
-            <circle cx="286" cy="182" r="14" fill="none" stroke="#15171A" stroke-opacity=".6" stroke-width="1.6"/>
-            <path d="M204 154h34M238 154l-8-5M238 154l-8 5" stroke="#9C4A22" stroke-width="1.4"/>
-            <path d="M86 154h-34M52 154l8-5M52 154l8 5" stroke="#9C4A22" stroke-width="1.4"/>
-            <path d="M146 132v-26M146 106l-5 8M146 106l5 8" stroke="#9C4A22" stroke-width="1.4"/>
+          <svg class="stage__fallback" id="fbHero" viewBox="0 0 420 300" role="img" aria-label="Самосвал: кузов 6 кубометров, разгрузка на три стороны" hidden>
+            <line x1="30" y1="236" x2="390" y2="236" stroke="#15171A" stroke-opacity=".16" stroke-width="1"/>
+            <path d="M92 232V126h162v106z" fill="#15171A"/>
+            <path d="M100 130h146l-6 26H106z" fill="#C0A173"/>
+            <path d="M92 126h162" stroke="#15171A" stroke-width="6"/>
+            <path d="M262 232v-70h44l34 44v26z" fill="#15171A"/>
+            <path d="M272 170h24l22 30h-46z" fill="#F1ECE3" fill-opacity=".92"/>
+            <path d="M262 232h82" stroke="#15171A" stroke-width="6"/>
+            <circle cx="146" cy="234" r="19" fill="#15171A"/><circle cx="146" cy="234" r="7" fill="#F1ECE3"/>
+            <circle cx="330" cy="234" r="19" fill="#15171A"/><circle cx="330" cy="234" r="7" fill="#F1ECE3"/>
+            <g stroke="#9C4A22" stroke-width="2.2" fill="none" stroke-linecap="square">
+              <path d="M92 176H48"/><path d="M56 169l-9 7 9 7"/>
+              <path d="M118 126v-30"/><path d="M111 104l7-9 7 9"/>
+              <path d="M228 126v-30"/><path d="M221 104l7-9 7 9"/>
+            </g>
+            <text x="26" y="272" fill="#625F58" font-family="Oswald, sans-serif" font-size="10" letter-spacing="1.6">НАЗАД · ВЛЕВО · ВПРАВО</text>
           </svg>
           <span class="stage__tag">Кузов 6 м³ · 3 стороны разгрузки</span>
         </div>
@@ -960,7 +970,7 @@ a.row{text-decoration:none}
   "description":"Доставка песка, гравия, стройматериалов и дров, вывоз мусора самосвалом до 3 тонн. Барановичи и Барановичский район.",
   "url":"https://99sitefast-ai.github.io/zdanovich-gruzoperevozki-baranovichi/",
   "telephone":"+375298264210",
-  "image":"https://99sitefast-ai.github.io/zdanovich-gruzoperevozki-baranovichi/",
+  "image":"https://99sitefast-ai.github.io/zdanovich-gruzoperevozki-baranovichi/og.png",
   "address":{
     "@type":"PostalAddress",
     "addressLocality":"Барановичи",
@@ -1049,6 +1059,11 @@ a.row{text-decoration:none}
     });
     if (animate) window.scrollTo({top:0, behavior: reduce ? "auto" : "smooth"});
     else window.scrollTo(0,0);
+    var h1 = document.querySelector(".page.is-active h1");
+    if (h1 && animate){
+      h1.setAttribute("tabindex","-1");
+      try { h1.focus({preventScroll:true}); } catch(e) { h1.focus(); }
+    }
     closeNav();
     observeReveals();
     if (window.__tipUpdate) window.__tipUpdate();
@@ -1149,29 +1164,33 @@ a.row{text-decoration:none}
 
   function heroFallback(){
     if (!fbHero || !heroCanvas) return;
-    fbHero.hidden = false;
+    fbHero.removeAttribute("hidden");
     heroCanvas.style.display = "none";
   }
   function tipFallback(){
     if (!tipStage || tipFallbackShown) return;
     tipFallbackShown = true;
+    tipStage.classList.add("is-static");
     if (tipCanvas) tipCanvas.style.display = "none";
     var svg = document.createElement("div");
-    svg.innerHTML = '<svg viewBox="0 0 420 300" width="100%" height="100%" role="img" aria-label="Схема кузова: разгрузка назад, влево и вправо">' +
-      '<g fill="none" stroke="#F1ECE3" stroke-opacity=".32" stroke-width="1.4">' +
-      '<path d="M132 206V108h156v98"/><path d="M132 206h156"/>' +
-      '<path d="M132 108l-24-16M288 108l24-16"/></g>' +
-      '<g stroke="#D08A5C" stroke-width="1.6" fill="none">' +
-      '<path d="M288 184h50M338 184l-9-6M338 184l-9 6"/>' +
-      '<path d="M132 184h-50M82 184l9-6M82 184l9 6"/>' +
-      '<path d="M210 206v30M210 236l-6-9M210 236l6-9"/></g>' +
-      '<text x="210" y="266" fill="#F1ECE3" fill-opacity=".5" font-family="Oswald, sans-serif" font-size="11" text-anchor="middle" letter-spacing="2">НАЗАД · ВЛЕВО · ВПРАВО</text>' +
+    svg.innerHTML = '<svg viewBox="0 0 420 300" width="100%" height="100%" role="img" aria-label="Схема: кузов наклоняется назад, влево и вправо">' +
+      '<g fill="#F1ECE3" fill-opacity=".9">' +
+      '<path d="M78 118h84v58H78z"/><path d="M78 176l-14 26h112l-14-26z" fill-opacity=".35"/>' +
+      '</g>' +
+      '<g fill="#D08A5C"><path d="M120 236v-26"/></g>' +
+      '<g stroke="#D08A5C" stroke-width="2" fill="none"><path d="M120 236v-24M113 218l7-8 7 8"/></g>' +
+      '<g fill="#F1ECE3" fill-opacity=".9"><path d="M168 150l84-32v58l-84-26z"/></g>' +
+      '<g fill="#F1ECE3" fill-opacity=".9"><path d="M336 118l-84 32v26l84 0z" fill-opacity=".55"/></g>' +
+      '<g stroke="#F1ECE3" stroke-opacity=".18" stroke-width="1"><path d="M20 200h380"/></g>' +
+      '<text x="120" y="272" fill="#F1ECE3" fill-opacity=".55" font-family="Oswald, sans-serif" font-size="10" text-anchor="middle" letter-spacing="1.6">НАЗАД</text>' +
+      '<text x="210" y="272" fill="#F1ECE3" fill-opacity=".55" font-family="Oswald, sans-serif" font-size="10" text-anchor="middle" letter-spacing="1.6">ВЛЕВО</text>' +
+      '<text x="300" y="272" fill="#F1ECE3" fill-opacity=".55" font-family="Oswald, sans-serif" font-size="10" text-anchor="middle" letter-spacing="1.6">ВПРАВО</text>' +
       '</svg>';
     tipStage.insertBefore(svg.firstChild, tipStage.firstChild);
   }
   if (!wantHero) heroFallback();
   if (!wantTip) tipFallback();
-  if (tipItems.length) tipItems[0].classList.add("on");
+
 
   if (wantHero || wantTip){
     import("three").then(function(THREE){
@@ -1215,7 +1234,7 @@ a.row{text-decoration:none}
         camera.lookAt(0, 0.55, 0);
         var renderer = makeRenderer(heroCanvas);
 
-        var body = new THREE.MeshStandardMaterial({color:0x2E3338, metalness:0.42, roughness:0.5, flatShading:true});
+        var body = new THREE.MeshStandardMaterial({color:0x3A4047, metalness:0.38, roughness:0.52, flatShading:true});
         var inner = new THREE.MeshStandardMaterial({color:0x1C1F23, metalness:0.25, roughness:0.75, flatShading:true});
         var sand = new THREE.MeshStandardMaterial({color:0xC0A173, metalness:0.0, roughness:0.95, flatShading:true});
 
@@ -1246,9 +1265,12 @@ a.row{text-decoration:none}
         var dir = new THREE.DirectionalLight(0xffffff, 1.55);
         dir.position.set(4.5, 7, 5);
         scene.add(dir);
-        var fill = new THREE.DirectionalLight(0xffffff, 0.35);
+        var fill = new THREE.DirectionalLight(0xffffff, 0.5);
         fill.position.set(-5, 3, -4);
         scene.add(fill);
+        var rim = new THREE.DirectionalLight(0xffffff, 0.45);
+        rim.position.set(-3, 2, 6);
+        scene.add(rim);
 
         var api = {renderer:renderer, scene:scene, camera:camera, pivot:pivot, heap:heap, tilt:0, axis:"x", speed:0.0};
 
@@ -1334,6 +1356,7 @@ a.row{text-decoration:none}
         function setState(i){
           if (api.state === i) return;
           api.state = i;
+          if (i === -1){ api.px = 0; api.pz = 0; api.tx = 0; api.tz = 0; }
           if (i === 0){ api.px = 0; api.pz = halfD; api.tx = 0.62; api.tz = 0; }
           if (i === 1){ api.px = -halfW; api.pz = 0; api.tx = 0; api.tz = 0.62; }
           if (i === 2){ api.px = halfW; api.pz = 0; api.tx = 0; api.tz = -0.62; }
@@ -1353,7 +1376,7 @@ a.row{text-decoration:none}
           renderer.render(scene, camera);
         };
 
-        setState(0);
+        setState(-1);
 
         /* scroll driver */
         function onScroll(){
@@ -1362,7 +1385,7 @@ a.row{text-decoration:none}
           var total = rect.height - window.innerHeight;
           var p = total > 0 ? (-rect.top) / total : 0;
           p = Math.max(0, Math.min(0.999, p));
-          var idx = Math.min(2, Math.floor(p * 3));
+          var idx = p < 0.14 ? -1 : Math.min(2, Math.floor((p - 0.14) / 0.86 * 3));
           api.setState(idx);
         }
         window.addEventListener("scroll", onScroll, {passive:true});
@@ -1404,9 +1427,9 @@ a.row{text-decoration:none}
       function fpsWatch(t){
         if (checked) return;
         frames++;
-        if (t - start > 1600){
+        if (t - start > 2600){
           var fps = frames / ((t - start)/1000);
-          if (fps < 40 && heroScene){
+          if (fps < 30 && heroScene){
             heroScene.renderer.dispose();
             heroFallback();
             scenes = scenes.filter(function(s){ return s !== heroScene; });
